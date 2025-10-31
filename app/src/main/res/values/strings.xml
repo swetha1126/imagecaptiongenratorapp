@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ImageCaptionApp</string>
+    <string name="image_desc">Selected image</string>
+    <string name="select_image">Select Image</string>
+    <string name="generate_caption">Generate Caption</string>
+    <string name="caption_placeholder">Caption will appear here</string>
+</resources>
